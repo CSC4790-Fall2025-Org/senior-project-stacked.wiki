@@ -1,4 +1,5 @@
 # 09/12
+Our group met and discussed our project goals and our future career objectives. Not only did we split some work, but we got to know each other more. We decided to work with two parking garages for now, and for our web app, we will be using React and Tailwind CSS. Before sprint 1 is due, we are going to research Nova's parking garages, work on the database and schema, and work on the frontend.
 
 # 09/19
 
