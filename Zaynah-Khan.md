@@ -1,4 +1,5 @@
 # 09/12
+For this week, we worked on laying out our sprint 1 goals. We divided up responsibilities including the database schema, frontend and backend work, and any data collection. We also talked about what kind of tech stack we wanted to use and determined when our next meeting will be. I will be working on trying to get more information about the parking department at Villanova and starting on the frontend/backend system.
 
 # 09/19
 
