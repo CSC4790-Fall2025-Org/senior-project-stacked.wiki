@@ -2,6 +2,7 @@
 Our group met and discussed our project goals and our future career objectives. Not only did we split some work, but we got to know each other more. We decided to work with two parking garages for now, and for our web app, we will be using React and Tailwind CSS. Before sprint 1 is due, we are going to research Nova's parking garages, work on the database and schema, and work on the frontend.
 
 # 09/19
+Our group met again on Thursday to discuss what we have been working and researching on. I worked on the database for our project using SQL; I assigned IDs to users and needed entities and attributes. We discussed potential changes or add-ons that could be beneficial for our tasks. We're going to continue working on our tasks and meet again next week.
 
 # 09/26
 
