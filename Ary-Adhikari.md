@@ -9,9 +9,12 @@ Lot name (e.g., I-1, S-3)
 Open spots (mock number)
 Last updated timestamp.
 
+jdob: ✅  P.S. Universal was absolutely amazing :) And then my dumb ass got my COVID vaccine the day I got back and coupled with the trip exhaustion, got knocked pretty hard on my ass last week.
 
 # 09/19
 - Hi! This week we met on the 9/18 to talk more about the project. Zaynah worked on the frontend and we discussed what else could be added before our first sprint. This week I also looked more into business models that we might have offer our clients. 
+
+jdob: ✅ 
 
 # 09/26
 
