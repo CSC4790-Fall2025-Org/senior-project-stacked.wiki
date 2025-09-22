@@ -1,8 +1,12 @@
 # 09/12
 For this week, we worked on laying out our sprint 1 goals. We divided up responsibilities including the database schema, frontend and backend work, and any data collection. We also talked about what kind of tech stack we wanted to use and determined when our next meeting will be. I will be working on trying to get more information about the parking department at Villanova and starting on the frontend/backend system.
 
+jdob: ✅ 
+
 # 09/19
 For this week, we met again on Thursday to discuss the changes we made based on the responsibilities we assigned to each other. I worked on setting up the repository and making the frontend changes so there is a functional frontend page setup with mock data. We also talked about potential fixes or changes to our frontend page during our Thursday meeting. Another group member worked on assigning ids to users and other components that will be implemented in our backend in the future. 
+
+jdob: ✅ 
 
 # 09/26
 
