@@ -11,7 +11,7 @@ Last updated timestamp.
 
 
 # 09/19
-- Hi! This week we met on the 9/18 to talk more about the project. Zaynah worked on the frontend and we discussed what else could we added before our first sprint. This week I also looked more into business models that we might have offer our clients. 
+- Hi! This week we met on the 9/18 to talk more about the project. Zaynah worked on the frontend and we discussed what else could be added before our first sprint. This week I also looked more into business models that we might have offer our clients. 
 
 # 09/26
 
