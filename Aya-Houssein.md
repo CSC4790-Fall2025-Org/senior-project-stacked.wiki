@@ -9,6 +9,7 @@ We met for a group meeting on 9/18 to discuss progress from the previous week. W
 jdob: ✅ 
 
 # 09/26
+After our presentation, it was helpful to compare our progress with that of other groups. We definitely anticipate the next sprint being a lot more fast-paced than the previous one, especially since we will have a lot of work to do with the database and shift gears to an app. We still plan on having weekly meetings (at least once or twice a week) to discuss roadblocks, divide work, and address any other concerns. This week, we have to create all of our mock data and reach out to the parking office. Even if they give us accurate numbers in terms of lot availability and spaces, we will likely still use mock data when it comes to real-time updates. 
 
 # 10/03
 
