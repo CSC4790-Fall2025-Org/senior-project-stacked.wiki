@@ -17,6 +17,8 @@ jdob: ✅  P.S. Universal was absolutely amazing :) And then my dumb ass got my 
 jdob: ✅ 
 
 # 09/26
+Hi! This week we worked on ensuring that everyone was well prepared for our first sprint review. We also spoke about our next goals for the next sprint and now are planning and working towards achieving the goal. I think we still want to try making an app, and if things do not work  pivoting. 
+
 
 # 10/03
 
