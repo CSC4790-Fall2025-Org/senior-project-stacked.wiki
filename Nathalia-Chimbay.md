@@ -9,6 +9,7 @@ Our group met again on Thursday to discuss what we have been working and researc
 jdob: ✅ 
 
 # 09/26
+Before our presentation, our group met to practice our slides. Sprint 1 presentations were helpful to bounce off ideas with classmates and listen to feedback. The next sprint will have a lot more progress and hopefully shift to an app. We will continue our weekly meetings because they help us stay on track. 
 
 # 10/03
 
