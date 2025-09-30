@@ -11,6 +11,9 @@ jdob: ✅
 # 09/26
 After our presentation, it was helpful to compare our progress with that of other groups. We definitely anticipate the next sprint being a lot more fast-paced than the previous one, especially since we will have a lot of work to do with the database and shift gears to an app. We still plan on having weekly meetings (at least once or twice a week) to discuss roadblocks, divide work, and address any other concerns. This week, we have to create all of our mock data and reach out to the parking office. Even if they give us accurate numbers in terms of lot availability and spaces, we will likely still use mock data when it comes to real-time updates. 
 
+jdob: ✅ 
+I think I said this during class, but if you get any pushback from the parking office or need proof this is for a class, let me know.
+
 # 10/03
 
 # 10/10
