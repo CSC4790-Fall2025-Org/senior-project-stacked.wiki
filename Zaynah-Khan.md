@@ -12,6 +12,8 @@ jdob: ✅
 
 The week of Sprint 1, we were tying up loose ends and gathering information for our presentation slide deck. Before our presentation, we met up and practiced our parts. We made sure everything was put together and ran the demo a few times to make sure there were no bugs. 
 
+jdob: ✅ 
+
 # 10/03
 
 # 10/10
