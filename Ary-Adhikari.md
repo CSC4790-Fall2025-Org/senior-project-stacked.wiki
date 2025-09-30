@@ -20,6 +20,8 @@ jdob: ✅
 I'm so glad you feel better.
 Hi! This week we worked on ensuring that everyone was well prepared for our first sprint review. We also spoke about our next goals for the next sprint and now are planning and working towards achieving the goal. I think we still want to try making an app, and if things do not work  pivoting. 
 
+jdob: ✅ 
+Awesome, glad to hear I didn't talk you out of the mobile app. Like you said, don't be afraid to pivot if it feels like progress will go too slowly.
 
 # 10/03
 
