@@ -17,6 +17,8 @@ I think I said this during class, but if you get any pushback from the parking o
 # 10/03
 This week, we met to review the next sprint goals and determine what needs to be done by when. We assigned roles, but we understand that midterms are coming up and everyone might be busier, so we'll meet again at the end of the week and go from there. If need be, we will use fall break to catch up and make sure we're in a good place. 
 
+jdob: ✅ 
+
 # 10/10
 
 # 10/17
