@@ -25,6 +25,8 @@ Awesome, glad to hear I didn't talk you out of the mobile app. Like you said, do
 
 # 10/03
 
+jdob: ❌ 
+
 # 10/10
 
 # 10/17
