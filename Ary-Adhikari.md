@@ -28,6 +28,8 @@ Awesome, glad to hear I didn't talk you out of the mobile app. Like you said, do
 jdob: ❌ 
 
 # 10/10
+Hi!completely forgot to write the check in for last week. But this week we all worked on what was assigned to us. We met on 10/09 to talk about our progress.  And talked about what are going to be some of our defining features in our app.
+
 
 # 10/17
 
