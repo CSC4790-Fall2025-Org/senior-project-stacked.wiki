@@ -20,6 +20,7 @@ This week, we met to review the next sprint goals and determine what needs to be
 jdob: ✅ 
 
 # 10/10
+We met yesterday to check progress and discuss our next steps. By the end of the break, we should be done with our mock data and get it working with our web app. This is needed before we start implementing the parking spot reserve feature. 
 
 # 10/17
 
