@@ -28,8 +28,9 @@ Awesome, glad to hear I didn't talk you out of the mobile app. Like you said, do
 jdob: ❌ 
 
 # 10/10
-Hi!completely forgot to write the check in for last week. But this week we all worked on what was assigned to us. We met on 10/09 to talk about our progress.  And talked about what are going to be some of our defining features in our app.
+Hi! Completely forgot to write the check in for last week.
 
+We researched existing parking lot apps and collected notes on strengths, and gap. We met on 10/09 to talk about the research and align next steps. We discussed defining features for our app and narrowed a short list to explore further. We decided to push active app development to Sprint 3 and keep our focus on the website for this sprint.
 
 # 10/17
 
