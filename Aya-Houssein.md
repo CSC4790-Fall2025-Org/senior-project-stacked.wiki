@@ -22,6 +22,8 @@ jdob: ✅
 # 10/10
 We met yesterday to check progress and discuss our next steps. By the end of the break, we should be done with our mock data and get it working with our web app. This is needed before we start implementing the parking spot reserve feature. 
 
+jdob: ✅ 
+
 # 10/17
 
 _Fall Break, no status needed_
