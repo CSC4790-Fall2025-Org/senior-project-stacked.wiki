@@ -32,6 +32,8 @@ Hi! Completely forgot to write the check in for last week.
 
 We researched existing parking lot apps and collected notes on strengths, and gap. We met on 10/09 to talk about the research and align next steps. We discussed defining features for our app and narrowed a short list to explore further. We decided to push active app development to Sprint 3 and keep our focus on the website for this sprint.
 
+jdob: ✅  Sorry to throw a wrench in your plans on Sprint 2 v. 3. 
+
 # 10/17
 
 _Fall Break, no status needed_
