@@ -20,6 +20,8 @@ jdob: ❌
 
 # 10/10
 
+jdob: ❌ 
+
 # 10/17
 
 #Fall Break, no status needed
