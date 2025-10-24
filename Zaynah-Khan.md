@@ -28,6 +28,8 @@ jdob: ❌
 
 # 10/24
 
+We discussed what we all worked on this week and how we are going to go about working on the reservation system. We want to make it feel less "crowded" and more functional. We also talked about how we want to go about storing data and connecting it with the frontend.
+
 # 10/31
 
 # 11/07
