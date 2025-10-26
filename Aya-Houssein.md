@@ -29,7 +29,7 @@ jdob: ✅
 _Fall Break, no status needed_
 
 # 10/24
-
+We had a check-in this week to discuss progress. Some of the updates focused on the reservation system, navigation bar, and database mock data. 
 # 10/31
 
 # 11/07
