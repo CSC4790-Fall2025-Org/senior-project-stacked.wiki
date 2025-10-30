@@ -28,6 +28,8 @@ _Fall Break, no status needed_
 # 10/24
 We met and discussed some updates and details that we added and changed. We're using NEON for the database, so it was more efficient when we connected the frontend. We will continue to polish our web app and mock data. 
 
+jdob: ✅ 
+
 # 10/31
 
 # 11/07
