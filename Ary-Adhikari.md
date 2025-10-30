@@ -40,6 +40,9 @@ _Fall Break, no status needed_
 
 # 10/24
 This week I worked on the navigation bar and also figuring out what features would make sense for the website, I will continue working on the front-end of the website.
+
+jdob: ✅ 
+
 # 10/31
 
 # 11/07
