@@ -34,6 +34,7 @@ We had a check-in this week to discuss progress. Some of the updates focused on 
 jdob: ✅ 
 
 # 10/31
+We're still working on obtaining realistic mock data (we currently have temporary values) and then connecting the database to the web app for proper functionality. 
 
 # 11/07
 
