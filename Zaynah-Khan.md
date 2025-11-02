@@ -34,6 +34,8 @@ jdob: ✅
 
 # 10/31
 
+This week, I continued working on the reservation system. There are still some issues of crowding. We are trying to add a car icon that moves but right now it just looks like some pixels. We will continue working on the icon to make sure it is clean and smooth.
+
 # 11/07
 
 # 11/14
