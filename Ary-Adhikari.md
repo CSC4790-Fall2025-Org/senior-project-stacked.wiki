@@ -44,6 +44,8 @@ This week I worked on the navigation bar and also figuring out what features wou
 jdob: ✅ 
 
 # 10/31
+Happy Halloween! 
+Continued working on the resources and settings tab. I was also having difficulties running the app locally after changes were pushed, so spend some time fixing that as well. 
 
 # 11/07
 
