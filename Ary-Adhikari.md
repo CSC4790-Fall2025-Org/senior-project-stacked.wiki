@@ -47,10 +47,14 @@ jdob: ✅
 Happy Halloween! 
 Continued working on the resources and settings tab. I was also having difficulties running the app locally after changes were pushed, so spend some time fixing that as well. 
 
+jdob: ✅ 🎃 
+
 # 11/07
 Hello Professor, 
 This week we met with the parking department, meeting with them helped us finalize our mock data since we were able to get more accurate numbers.They also talked about a possibility of having a mix between social media and uber where students can offer their driving services to other students we are also looking/thinking about implementing it. 
 Let us know what you think. 
+
+jdob: ✅ 
 
 # 11/14
 
