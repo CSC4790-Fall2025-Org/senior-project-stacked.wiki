@@ -33,8 +33,12 @@ jdob: ✅
 # 10/31
 Discussed some new updates we can add and how to fix the car icon. Focused on our data and connecting front and backend. We are polishing our web app and meeting with parking department!
 
+jdob: ✅ 
+
 # 11/07
 Met with parking department and got great insight from what the Parking Department actually want and their stats about the parking lots we are using. Discussed how we are presenting and how to style the slides.
+
+jdob: ✅  I'm super excited to hear they were receptive to talking to you.
 
 # 11/14
 
