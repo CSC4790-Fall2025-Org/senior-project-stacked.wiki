@@ -32,6 +32,8 @@ jdob: ✅
 
 # 10/31
 
+Discussed some new updates we can add and how to fix the car icon. Focused on our data and connecting front and backend. We are polishing our web app and meeting with parking department!
+
 # 11/07
 
 # 11/14
