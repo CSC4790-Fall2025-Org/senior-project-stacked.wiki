@@ -44,6 +44,7 @@ This week, we had a meeting with the parking department to finalize our mock dat
 jdob: ✅ 
 
 # 11/14
+This week we met mostly just to work on the slideshow and push some last-minute changes needed for our demo and sprint review. 
 
 # 11/21
 
