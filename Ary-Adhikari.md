@@ -57,6 +57,7 @@ Let us know what you think.
 jdob: ✅ 
 
 # 11/14
+- Made the reservation panel, worked on the login page. Got ready for sprint two. 
 
 # 11/21
 
