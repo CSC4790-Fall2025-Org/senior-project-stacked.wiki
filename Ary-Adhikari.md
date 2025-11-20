@@ -60,6 +60,7 @@ jdob: ✅
 - Made the reservation panel, worked on the login page. Got ready for sprint two. 
 
 # 11/21
+- Hello! we continued working on the UI. 
 
 # 11/28
 
