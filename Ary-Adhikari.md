@@ -60,7 +60,7 @@ jdob: ✅
 - Made the reservation panel, worked on the login page. Got ready for sprint two. 
 
 # 11/21
-- Hello! we continued working on the UI. 
+- Hello! we continued working on cleaning our UI to make it more user friendly. Did not realize how close the presentation already is. It's crunch time!
 
 # 11/28
 
