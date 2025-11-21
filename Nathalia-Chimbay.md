@@ -42,6 +42,9 @@ jdob: ✅  I'm super excited to hear they were receptive to talking to you.
 
 # 11/14
 
+jdob: ✅ 
+I didn't get a chance to grade these until the 21st, so it feels unfair to penalize you for missing this since I didn't read it in an appropriate timeframe.
+
 # 11/21
 
 # 11/28
