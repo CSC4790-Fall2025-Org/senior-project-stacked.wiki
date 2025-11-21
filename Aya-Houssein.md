@@ -46,6 +46,8 @@ jdob: ✅
 # 11/14
 This week we met mostly just to work on the slideshow and push some last-minute changes needed for our demo and sprint review. 
 
+jdob: ✅ 
+
 # 11/21
 
 # 11/28
