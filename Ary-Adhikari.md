@@ -64,6 +64,8 @@ jdob: ✅
 # 11/21
 - Hello! we continued working on cleaning our UI to make it more user friendly. Did not realize how close the presentation already is. It's crunch time!
 
+jdob: ✅  Just think of how awesome the final week of classes will be when you are totally done with my class :)
+
 # 11/28
 
 _Thanksgiving Break no status needed_
