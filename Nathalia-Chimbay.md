@@ -47,6 +47,8 @@ I didn't get a chance to grade these until the 21st, so it feels unfair to penal
 
 # 11/21
 
+jdob: ❌ 
+
 # 11/28
 
 _Thanksgiving Break no status needed_
