@@ -50,6 +50,9 @@ jdob: ✅
 
 # 11/21
 We're working on the user interface and trying to change the appearance of our web app. We also need to come up with a catchy name because there is not a lot of time before the next sprint and presentations. We'll probably have to do some work over break next week to be in a good spot when we get back. 
+
+jdob: ✅ 
+
 # 11/28
 
 _Thanksgiving Break no status needed_
