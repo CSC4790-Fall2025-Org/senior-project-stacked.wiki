@@ -71,3 +71,4 @@ jdob: ✅  Just think of how awesome the final week of classes will be when you 
 _Thanksgiving Break no status needed_
 
 # 12/05
+-Honestly,I remember having a brief conversation with you in the beginning of the semester: saying that I would be down to work on anything that my teammates were passionate about  I really enjoyed the project that we worked on. I think this is most advanced project I have worked on and that made me feel really good. In a way I also enjoyed coding because of it because I was so passionate about our project. 
