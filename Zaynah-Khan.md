@@ -40,6 +40,8 @@ jdob: ✅
 
 # 11/07
 
+This was when we talked to the parking department and they gave us input for our data and gave us advice overall on how we should go about everything. We also discussed our presentation.
+
 jdob: ❌ 
 
 # 11/14
@@ -49,6 +51,8 @@ I didn't get a chance to grade these until the 21st, so it feels unfair to penal
 
 # 11/21
 
+This was when we were working on cleaning up the map and continued working on the potential carpool system. We were also working on project name and overall presentation work before break.
+
 jdob: ❌ 
 
 # 11/28
@@ -56,3 +60,5 @@ jdob: ❌
 #Thanksgiving Break no status needed
 
 # 12/05
+
+We fully implemented the carpool system and fully cleaned up the user interface. Everything looks a lot cleaner. The car is moving smoother and the map was changed from Leaflet to Maptiler using an API key. We also practiced presenting for Sprint 3 and the final presentation. 
