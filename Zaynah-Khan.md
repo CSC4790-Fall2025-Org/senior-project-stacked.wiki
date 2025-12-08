@@ -62,3 +62,5 @@ jdob: ❌
 # 12/05
 
 We fully implemented the carpool system and fully cleaned up the user interface. Everything looks a lot cleaner. The car is moving smoother and the map was changed from Leaflet to Maptiler using an API key. We also practiced presenting for Sprint 3 and the final presentation. Overall, I felt great about our project and it was really cool to see everything come together. I think I was a little nostalgic at the end because I did have an amazing time building on the components of this project. I think working more with the map and having some conflicts was expected and it was interesting to see the application become what it was after all conflicts were resolved in ways I previously would not think about. 
+
+jdob: ✅ That nostalgia is great for me to hear. I like the idea of being part of a class that you'll remember for a while.
