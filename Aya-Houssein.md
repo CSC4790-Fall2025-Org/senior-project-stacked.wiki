@@ -59,3 +59,5 @@ _Thanksgiving Break no status needed_
 
 # 12/05
 Thank you for a great semester! Each sprint honestly flew by, and it's hard to believe the project is done. This week, we worked on preparing for the last sprint and final touch-ups. We also practiced presenting for the final presentation on Friday. Overall, it was rewarding to see the progress from the beginning, especially when we were still coming up with ideas and had a much broader scope on what we wanted to accomplish, and then how we had to make adjustments along the way. 
+
+jdob: ✅ For a team where nearly all of you expressed to me that you don't love coding, you crushed it. 
